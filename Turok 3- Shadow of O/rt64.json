@@ -12,6 +12,34 @@
     "textures": [
         {
             "hashes": {
+                "rice": "9c827d1d#4#0",
+                "rt64": "8bcbf15347ecb2ac"
+            },
+            "path": ""
+        },
+        {
+            "hashes": {
+                "rice": "a0197648#4#0",
+                "rt64": "552c7b164ea6b5da"
+            },
+            "path": ""
+        },
+        {
+            "hashes": {
+                "rice": "4b86d5ac#4#0",
+                "rt64": "b2420a0477b9330f"
+            },
+            "path": ""
+        },
+        {
+            "hashes": {
+                "rice": "af0c32d7#4#0",
+                "rt64": "6668f1571912b251"
+            },
+            "path": ""
+        },
+        {
+            "hashes": {
                 "rice": "7e0fed2c#0#2",
                 "rt64": "0004b6cbdc9e3877"
             },
