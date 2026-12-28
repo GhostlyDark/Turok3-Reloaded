@@ -1,0 +1,12 @@
+{
+    "authors" : [
+        "GhostlyDark"
+    ],
+    "description" : "Turok 3: Shadow of Oblivion HD texture pack",
+    "display_name" : "Turok 3 Reloaded",
+    "game_id" : "turok3",
+    "id" : "Turok3-Reloaded",
+    "minimum_recomp_version" : "0.0.1",
+    "short_description" : "HD texture pack",
+    "version" : "1.0.1"
+}
